@@ -1,0 +1,14 @@
+[[language]]
+name = "c"
+language-servers = ["esp-clangd"]
+
+[[language]]
+name = "cpp"
+language-servers = ["esp-clangd"]
+
+[language-server.esp-clangd]
+command = "C:/Espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin/clangd.exe"
+args = [
+    "--compile-commands-dir=./build",
+    "--background-index"
+]

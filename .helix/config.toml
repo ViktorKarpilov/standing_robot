@@ -1,0 +1,15 @@
+[editor.file-picker]
+hidden = false
+ignore = true
+git-ignore = true
+git-global = true
+git-exclude = true
+
+# [editor.file-picker.ignore-patterns]
+# patterns = [
+#     "build/",
+#     ".pio/",
+#     "managed_components/",
+#     "node_modules/",
+#     ".git/"
+# ]

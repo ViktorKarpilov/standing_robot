@@ -1,0 +1,6 @@
+build/
+.cache/
+.pio/
+managed_components/
+dependencies.lock
+sdkconfig.old

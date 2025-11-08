@@ -1,0 +1,10 @@
+CompileFlags:
+  Add:
+    - -isystem
+    - C:/Espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/lib/clang-runtimes/xtensa-esp-unknown-elf/esp32/include
+    - -isystem  
+    - C:/Espressif/frameworks/esp-idf-v5.5.1/components/newlib/platform_include
+  Remove:
+    - -fno-shrink-wrap
+    - -fstrict-volatile-bitfields
+    - -fno-tree-switch-conversion

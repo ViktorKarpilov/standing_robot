@@ -1,0 +1,20 @@
+menu "Stepper Driver Configuration"
+    config STEPPER_DRIVER_VERBOSE
+        bool "Enable stepper driver verbose logs"
+        default n
+        
+    config STEPPER_MOTOR_LEFT_FREQUENCY
+        int "Left motor base frequency"
+        default 90
+        range 1 1000
+        
+    config STEPPER_MOTOR_RIGHT_FREQUENCY
+        int "Right motor base frequency"
+        default 90
+        range 1 1000
+        
+    config STEPPER_MOTOR_TASK_PRIORITY
+        int "Stepper motor task priority"
+        default 2
+        range 1 24
+endmenu

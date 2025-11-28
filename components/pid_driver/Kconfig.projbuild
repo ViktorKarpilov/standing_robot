@@ -1,0 +1,7 @@
+menu "Custom Logging"
+    config PID_DRIVER_VERBOSE
+        bool "Enable PID driver verbose logs"
+        default n
+        help
+            Enable detailed logging for PID driver
+endmenu
